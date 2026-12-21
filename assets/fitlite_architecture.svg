@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290">
+  <rect width="960" height="290" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+  <text x="30" y="34" fill="#111827" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700">FitLite (飞碳) — Three-Tier Anti-Counterfeiting System Architecture</text>
+  <text x="30" y="53" fill="#6B7280" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11">Commercial Case Study · Pre-release / Pending Production Launch (No client code or real data exposed)</text>
+  <defs>
+    <marker id="flA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#18181B"/>
+    </marker>
+  </defs>
+
+  <!-- Left: Factory -->
+  <rect x="30" y="82" width="248" height="122" rx="10" fill="#FAFAFA" stroke="#18181B" stroke-width="1.6"/>
+  <rect x="30" y="82" width="248" height="28" rx="10" fill="#18181B"/>
+  <text x="154" y="101" text-anchor="middle" fill="#FAFAFA" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700">1. Factory Desktop Issuer (Windows)</text>
+  <text x="48" y="132" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Python / WebView / PyInstaller</text>
+  <text x="48" y="152" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Batch Issuance &amp; Dual-Person Review</text>
+  <text x="48" y="172" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Direct TSC TTP-244 Pro (TSPL) Print</text>
+  <text x="48" y="192" fill="#52525B" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.5">• QR Decode Self-Check &amp; Auto-Update</text>
+
+  <!-- Center: Backend -->
+  <rect x="356" y="82" width="248" height="122" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
+  <rect x="356" y="82" width="248" height="28" rx="10" fill="#0F766E"/>
+  <text x="480" y="101" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700">2. Cloud Backend &amp; MySQL 8.0</text>
+  <text x="374" y="132" fill="#134E4A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Node.js 20 CloudRun API</text>
+  <text x="374" y="152" fill="#134E4A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• V1 → V2 Schema Migration &amp; ETL</text>
+  <text x="374" y="172" fill="#134E4A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• jscode2session + Server JWT Auth</text>
+  <text x="374" y="192" fill="#115E59" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.5">• Minimal PII (No Phone Collection)</text>
+
+  <!-- Right: Mini Program -->
+  <rect x="682" y="82" width="248" height="122" rx="10" fill="#FAFAFA" stroke="#18181B" stroke-width="1.6"/>
+  <rect x="682" y="82" width="248" height="28" rx="10" fill="#18181B"/>
+  <text x="806" y="101" text-anchor="middle" fill="#FAFAFA" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700">3. WeChat Mini Program</text>
+  <text x="700" y="132" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Consumer: Verify, Bind &amp; Garage</text>
+  <text x="700" y="152" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Staff: QC Grading &amp; Outbound Scan</text>
+  <text x="700" y="172" fill="#27272A" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.8">• Interactive 3D WebGL Wheel Stage</text>
+  <text x="700" y="192" fill="#52525B" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.5">• Zero Prior-Owner Info Leakage</text>
+
+  <!-- Bottom CI bar -->
+  <rect x="30" y="228" width="900" height="40" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.1"/>
+  <text x="480" y="252" text-anchor="middle" fill="#3F3F46" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11.2" font-weight="600">Engineering Guardrails:  GitHub Actions Automated Desktop Release  ·  Static Secret Scanning (lint-secrets.mjs)  ·  Automated API &amp; Migration Tests</text>
+
+  <line x1="278" y1="143" x2="352" y2="143" stroke="#18181B" stroke-width="1.7" marker-start="url(#flA)" marker-end="url(#flA)"/>
+  <text x="315" y="134" text-anchor="middle" fill="#52525B" font-family="'Consolas', monospace" font-size="9.5">HTTPS</text>
+  <line x1="604" y1="143" x2="678" y2="143" stroke="#18181B" stroke-width="1.7" marker-start="url(#flA)" marker-end="url(#flA)"/>
+  <text x="641" y="134" text-anchor="middle" fill="#52525B" font-family="'Consolas', monospace" font-size="9.5">JWT API</text>
+</svg>
