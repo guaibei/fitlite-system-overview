@@ -1,6 +1,6 @@
 <div align="center">
 
-# FitLite · 飞碳轮组
+# 睿族品牌 · 飞碳 FitLite 轮组
 
 **“一轮一码”防伪与工厂签发全栈系统 · 商业案例展示**
 
