@@ -1,6 +1,6 @@
 <div align="center">
 
-# 睿族品牌 · 飞碳 FitLite 轮组
+# 初创轮组品牌 · 飞碳 FitLite
 
 **“一轮一码”防伪与工厂签发全栈系统 · 商业案例展示**
 
@@ -10,13 +10,13 @@
 
 <p>
   <img src="https://img.shields.io/badge/Type-Commercial_Case_Study-111827?style=flat-square" alt="Case Study" />
-  <img src="https://img.shields.io/badge/Status-Pre--release_(Pending_Launch)-B45309?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Launching_Soon-B45309?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/Stack-MiniProgram_%C2%B7_Python_%C2%B7_Node.js-0F766E?style=flat-square" alt="Stack" />
 </p>
 
 </div>
 
-> **隐私与资产说明**：本仓库仅作脱敏商业案例与系统架构展示；**不含任何公司实拍产品图片、宣传概念图、生产批次数据或业务源码**。当前系统已完成开发与预发布验证，**待正式上线**。
+> **隐私与资产说明**：本仓库仅作脱敏商业案例与系统架构展示；**不含任何公司实拍产品图片、宣传概念图、生产批次数据或业务源码**。当前系统已完成开发与预发布验证，**即将正式上线**。
 
 ---
 
