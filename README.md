@@ -2,7 +2,7 @@
 
 # 初创轮组品牌 · 飞碳 FitLite
 
-**“一轮一码”防伪与工厂签发全栈系统 · 商业案例展示**
+**飞碳 FitLite 轮组防伪与追溯系统 · 2026.10–2026.12**
 
 <p>
   <a href="#中文案例">中文</a> &nbsp;·&nbsp; <a href="#english-case-study">English</a>
@@ -10,13 +10,13 @@
 
 <p>
   <img src="https://img.shields.io/badge/Type-Commercial_Case_Study-111827?style=flat-square" alt="Case Study" />
-  <img src="https://img.shields.io/badge/Status-Launching_Soon-B45309?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Pre_Release-B45309?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/Stack-MiniProgram_%C2%B7_Python_%C2%B7_Node.js-0F766E?style=flat-square" alt="Stack" />
 </p>
 
 </div>
 
-> **隐私与资产说明**：本仓库仅作脱敏商业案例与系统架构展示；**不含任何公司实拍产品图片、宣传概念图、生产批次数据或业务源码**。当前系统已完成开发与预发布验证，**即将正式上线**。
+> **隐私与资产说明**：本仓库仅作脱敏商业案例与系统架构展示；**不含任何公司实拍产品图片、宣传概念图、生产批次数据或业务源码**。已完成开发与预发布验证。
 
 ---
 
@@ -44,7 +44,9 @@
 
 高端碳纤维公路车轮组面临仿冒品流通、工厂批次贴标易错、质检出库与终端售后脱节的问题。项目目标是搭建一套轻量、工厂一线易上手、且尽量少采集用户隐私的“一轮一码”全链路系统。
 
-### 2. 我负责的模块（设计主导 + 三端协同）
+### 2. 全栈开发与三端联调
+
+我负责小程序交互设计，借助 AI 编程工具开发 Python 发码桌面端、Node.js 后端和微信小程序。工厂按批次生成编码，打印前解码自检并双人复核。员工在小程序完成质检和出库，消费者通过同一编码验真。本阶段完成了预发布环境中的流程验证。
 
 - **小程序设计风格主导**：独立确定整体极简工业风设计语言、版式审美、启动加载动效（如上图矢量复现）及消费者/员工双视角交互调性。
 - **工厂 Windows 桌面发码端**：基于 `Python + WebView + PyInstaller` 打包，支持建批发码、双人复核、二维码生成后解码自检、**TSC TTP-244 Pro（TSPL 指令）热敏打印机直连打标**，以及自动更新检查。
